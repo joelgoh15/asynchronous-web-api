@@ -1,10 +1,11 @@
-## Introduction
-Asynchronous Web-API.
+## About
+<p>Asynchronous Web-API. </p>
 
-## Technical Details
-A project with an emphasis on ASP.Net asynchronous Web-API for C.R.U.D operations.
 
-Technology stack and approach used:
+<p>A project with an emphasis on ASP.Net asynchronous Web-API for C.R.U.D operations.</p>
+
+<p>
+    Technology stack and approach used:
     <ul>
         <ul>
             <li>HTML5</li>
@@ -17,3 +18,17 @@ Technology stack and approach used:
             <li>MSSQL Database</li>
         </ul>
     </ul>
+</p>
+
+<p>
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "Porfolio6_1.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
+</p>
+
+
+
+    
