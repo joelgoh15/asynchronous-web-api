@@ -15,6 +15,7 @@
         <li>C#</li>
         <li>LINQ</li>
         <li>MSSQL Database</li>
+        <li>.NET Framework 4.8</li>
     </ul>
 </p>
 
