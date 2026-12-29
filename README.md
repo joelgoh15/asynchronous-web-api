@@ -24,7 +24,7 @@
   <ol>
     <li>Microsoft Visual Studio 2022 IDE.</li>
     <li>Double click "Porfolio6_1.sln" to open project.</li>
-    <li>Select "Start" button (optionally press the F5 button on keyboard).</li>
+    <li>Press the F5 button on keyboard to start application.</li>
   </ol>
 </p>
 
